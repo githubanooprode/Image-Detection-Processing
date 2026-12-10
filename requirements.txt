@@ -1,0 +1,12 @@
+numpy
+matplotlib
+opencv-python
+scikit-image
+scikit-learn
+scipy
+numba
+easyocr
+jupyter
+ultralytics
+cvzone
+mediapipe==0.10.14   # needs Python 3.9–3.12 (legacy mp.solutions API)
